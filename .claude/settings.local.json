@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build:*)",
+      "Bash(sqlcmd:*)",
+      "Bash(dir *)",
+      "Bash(grep -v \"obj\\\\\\\\\")",
+      "Bash(Get-ChildItem -Path \"D:\\\\VisualStudioRepos\\\\PersonalFinanceApp\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(Sort-Object)",
+      "Bash(Remove-Item \"D:\\\\VisualStudioRepos\\\\PersonalFinanceApp\\\\PersonalFinanceApp\\\\UI\\\\Controls\\\\InsightControl.cs\" -Force)",
+      "Bash(Remove-Item \"D:\\\\VisualStudioRepos\\\\PersonalFinanceApp\\\\PersonalFinanceApp\\\\UI\\\\Controls\\\\InsightControl.Designer.cs\" -Force)",
+      "Bash(Write-Host \"Deleted InsightControl files\")"
+    ]
+  }
+}

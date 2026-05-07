@@ -1,0 +1,4 @@
+Xóa hoàn toàn mục Phân tích (InsightControl.cs) chỉ để lại Phân tích trong ReportControl.cs thôi.
+Sửa Phân tích trong Báo cáo (ReportControl.cs) để tránh lặp với những chức năng khác trong mục Báo cáo (ReportControl.cs): tránh lặp với Biểu đồ, Báo cáo chi tiết. Nhưng Phân tích trong Báo cáo (ReportControl.cs) vẫn phải phân tích, so sánh đầy đủ nhưng không được lặp lại với những chức năng khác.
+Cập nhật lại xuất excel trong Báo cáo (ReportControl.cs) để đầy đủ sau khi cập nhật Phân tích.
+Tại Ngân sách (BudgetControl.cs) có một cái xuất excel và Xem tất cả báo cáo (BudgetAlertsForm.cs), Xem tất cả lịch sử (BudgetHistoryForm.cs) đều mỗi cái có thêm một cái xuất excel. Nên cần xóa hai cái xuất excel trong Xem tất cả báo cáo (BudgetAlertsForm.cs), Xem tất cả lịch sử (BudgetHistoryForm.cs) để gộp chung chức năng xuất excel ở Ngân sách (BudgetControl.cs) thôi. Sửa BudgetExportForm.cs để có thể xuất dữ liệu đầy đủ.
